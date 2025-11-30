@@ -1,0 +1,6 @@
+order_id,date,product,quantity,price,sales
+1,2025-11-01,Notebook,2,150,300
+2,2025-11-01,Pen,10,10,100
+3,2025-11-02,Notebook,1,150,150
+4,2025-11-03,Backpack,1,1200,1200
+5,2025-11-03,Pen,5,10,50
